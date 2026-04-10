@@ -1,0 +1,243 @@
+/* src/components/TaskCommon/taskCard.css */
+
+.task-items-con {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  width: 100%;
+  justify-content: flex-start;
+  align-content: flex-start;
+}
+
+.task-items-card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,.1);
+  padding: 1rem;
+  width: 280px;
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.task-section-right-con {
+  align-items: flex-start;
+}
+
+.task-section-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.task-section-title {
+  margin: 0;
+  font-size: 24px;
+  color: var(--text-primary, #1f2937);
+}
+
+/* ---- head % status icons --------------------------------- */
+.todo-status-color,
+.inProgress-status-color,
+.completed-status-color,
+.trash-status-color {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.todo-status-color { background: #ffab00; }
+.inProgress-status-color { background: #2196f3; }
+.completed-status-color { background: #4caf50; }
+.trash-status-color { background: #616161; }
+
+.task-card-status-con {
+  display: flex;
+  align-items: center;
+}
+
+.task-status-head {
+  margin-left: 0.5rem;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+/* ---- icon–text rows -------------------------------------- */
+.task-card-icon-con {
+  display: flex;
+  align-items: center;
+  margin-top: 0.4rem;
+}
+
+.task-card-head {
+  margin-right: 0.3rem;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.task-card-icon {
+  font-size: 1.2rem;
+  color: #777;
+}
+
+/* ---- dots menu -------------------------------------------- */
+.task-head.dots-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.dots-icon { font-size: 1.4rem; }
+
+.task-dots-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+}
+
+.dup-con {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.task-dup-icon,
+.task-delete-icon {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #777;
+}
+
+.task-dot-button {
+  background: #f1f1f1;
+  border: none;
+  padding: 0.3rem 0.6rem;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.task-dot-button:hover {
+  background: #e0e0e0;
+}
+
+/* ---- edit button ------------------------------------------ */
+.pop-edit-button {
+  margin-top: auto;
+  text-align: right;
+}
+
+.task-button {
+  background: #0366d6;
+  color: #fff;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.task-button:hover { background: #025bb5; }
+
+.team-card {
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 200px;
+}
+
+.team-card-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.team-card-name {
+  margin: 0;
+  color: var(--text-primary, #1f2937);
+  font-size: 22px;
+  word-break: break-word;
+}
+
+.team-card-label {
+  margin: 0;
+  color: #6b7280;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.team-card-lead {
+  margin: 0;
+  color: var(--text-primary, #111827);
+  font-size: 16px;
+  word-break: break-word;
+}
+
+.team-delete-button {
+  margin-top: auto;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  border-radius: 8px;
+  background-color: #fee2e2;
+  color: #b91c1c;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+.team-empty-state {
+  width: 100%;
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background-color: var(--bg-secondary, #ffffff);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.team-empty-copy,
+.team-feedback {
+  margin: 0;
+}
+
+.team-empty-copy {
+  color: var(--text-primary, #374151);
+  font-size: 16px;
+}
+
+.team-feedback {
+  color: #b91c1c;
+  font-size: 14px;
+}
+
+.team-page-error {
+  margin-bottom: 16px;
+}
+
+@media screen and (max-width: 768px) {
+  .task-section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .team-card {
+    width: 100%;
+    min-height: 180px;
+  }
+}
+
+/* ---- loader placeholder ------------------------------------ */
+.loader-con {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
